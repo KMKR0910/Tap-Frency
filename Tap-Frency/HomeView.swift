@@ -27,7 +27,7 @@ struct HomeView: View {
                 } label: {
                     ModeCard(
                         title: "Tap Frenzy",
-                        subtitle: "Score as many taps as you can in 10s",
+                        subtitle: "",
                         color: .blue
                     )
                 }
@@ -37,7 +37,7 @@ struct HomeView: View {
                 } label: {
                     ModeCard(
                         title: "Light It Up",
-                        subtitle: "Tap the lit card before it goes dark",
+                        subtitle: "",
                         color: .cyan
                     )
                 }
