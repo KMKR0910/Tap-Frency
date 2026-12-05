@@ -8,7 +8,7 @@
 import SwiftUI
 import Combine
 
-struct ContentView: View {
+struct TapFrenzyView: View {
 
     //Game state
     @State private var score = 0
@@ -301,5 +301,5 @@ enum GamePhase {
 }
 
 #Preview {
-    ContentView()
+    TapFrenzyView()
 }

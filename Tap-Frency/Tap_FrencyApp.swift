@@ -11,7 +11,7 @@ import SwiftUI
 struct Tap_FrencyApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HomeView()
         }
     }
 }
